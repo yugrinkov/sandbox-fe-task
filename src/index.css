@@ -1,0 +1,12 @@
+html, body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.radix-themes {
+      --default-font-family: 'Inter', system-ui, sans-serif;
+}
+
+.hoverable:hover {
+  background-color: #eee;
+  cursor: pointer;
+}
